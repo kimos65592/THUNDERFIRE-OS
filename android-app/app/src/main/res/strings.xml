@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Assistant</string>
+    <string name="accessibility_service_description">
+        تسمح هذه الخدمة للمساعد بفتح التطبيقات والتفاعل معها نيابة عنك،
+        بناءً على أوامر توافق عليها أنت فقط.
+    </string>
+    <string name="hint_message">اكتب أمر أو رسالة للمساعد...</string>
+    <string name="btn_send">إرسال</string>
+    <string name="btn_add_instruction">إضافة تعليمة دائمة</string>
+    <string name="settings_title">الإعدادات والتعليمات</string>
+    <string name="btn_enable_notification_access">تفعيل صلاحية قراءة الإشعارات</string>
+</resources>
